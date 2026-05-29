@@ -1,5 +1,5 @@
-import React from 'react';
 import { motion } from 'framer-motion';
+import ScrambledTitle from './ui/ScrambledTitle';
 
 const experiences = [
   {
@@ -26,10 +26,11 @@ const Experience = () => {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.2 }}
         transition={{ duration: 0.6 }}
+        style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}
       >
-        <h2>Experience</h2>
+        <ScrambledTitle as="h2" text="Experience" style={{ textAlign: 'center' }} />
         
-        <div style={{ position: 'relative', marginTop: '3rem', paddingLeft: '2rem', borderLeft: '2px solid var(--accent-purple)' }}>
+        <div style={{ position: 'relative', marginTop: '3rem', paddingLeft: '2rem', borderLeft: '2px solid var(--accent-purple)', maxWidth: '800px', width: '100%', display: 'flex', flexDirection: 'column' }}>
           {experiences.map((exp, index) => (
             <motion.div 
               key={exp.id}
@@ -53,7 +54,7 @@ const Experience = () => {
               
               <div className="glass" style={{ padding: '1.5rem 2rem' }}>
                 <h3 style={{ fontSize: '1.3rem', color: 'var(--text-main)' }}>{exp.role}</h3>
-                <h4 style={{ fontSize: '1.1rem', color: 'var(--accent-pink)', marginBottom: '0.5rem' }}>{exp.company} | {exp.period}</h4>
+                <h4 style={{ fontSize: '1.1rem', color: 'var(--primary)', marginBottom: '0.5rem' }}>{exp.company} | {exp.period}</h4>
                 <p style={{ color: 'var(--text-muted)' }}>{exp.description}</p>
               </div>
             </motion.div>

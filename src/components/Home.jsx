@@ -3,6 +3,7 @@ import { Canvas, useFrame } from '@react-three/fiber';
 import { Stars, Float, PerspectiveCamera } from '@react-three/drei';
 import { motion } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
+import ScrambledTitle from './ui/ScrambledTitle';
 
 const FloatingObject = () => {
   const meshRef = useRef();
@@ -17,7 +18,7 @@ const FloatingObject = () => {
     <Float speed={2} rotationIntensity={1} floatIntensity={2}>
       <mesh ref={meshRef}>
         <octahedronGeometry args={[1.5, 0]} />
-        <meshStandardMaterial color="#b538ff" wireframe opacity={0.5} transparent emissive="#ff007f" emissiveIntensity={0.5} />
+        <meshStandardMaterial color="#1e9df1" wireframe opacity={0.5} transparent emissive="#1e9df1" emissiveIntensity={0.5} />
       </mesh>
     </Float>
   );
@@ -42,9 +43,11 @@ const Home = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
         >
-          <h1 style={{ fontSize: '4.5rem', marginBottom: '1rem', textTransform: 'uppercase', letterSpacing: '4px' }}>
-            <span style={{ color: 'var(--text-main)' }}>Abhay Salimath</span>
-          </h1>
+          <ScrambledTitle 
+            as="h1"
+            text="Abhay Salimath"
+            style={{ fontSize: '4.5rem', marginBottom: '1rem', textTransform: 'uppercase', letterSpacing: '4px', color: 'var(--foreground)' }}
+          />
           <p style={{ fontSize: '1.2rem', color: 'var(--text-muted)', maxWidth: '700px', margin: '0 auto 3rem' }}>
             Final-year B.E. Computer Science student passionate about Python, AI/ML, and building impactful software. Seeking to reduce manual effort and improve user accessibility through AI.
           </p>

@@ -2,6 +2,8 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 
+import ScrambledTitle from './ui/ScrambledTitle';
+
 const navLinks = [
   { name: 'Home', href: '#home' },
   { name: 'Projects', href: '#projects' },
@@ -46,9 +48,11 @@ const Navbar = () => {
         animate={{ y: 0 }}
         transition={{ duration: 0.5 }}
       >
-        <div style={{ fontSize: '1.5rem', fontWeight: 'bold', color: 'var(--accent-neon)' }}>
-          ABHAY<span style={{ color: 'var(--accent-pink)' }}> SALIMATH </span>
-        </div>
+        <ScrambledTitle 
+          as="div" 
+          text="ABHAY SALIMATH" 
+          style={{ fontSize: '1.5rem', fontWeight: 'bold', color: 'var(--primary)', minWidth: '180px' }} 
+        />
 
         {/* Desktop Nav */}
         <div style={{ display: 'none', gap: '2rem' }} className="desktop-nav">

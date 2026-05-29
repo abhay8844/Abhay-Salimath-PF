@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 // We use react-icons to get real brand logos
 import { FaGithub, FaRobot } from 'react-icons/fa';
 import { SiPython, SiPytorch, SiTensorflow, SiScikitlearn, SiOpencv, SiFastapi, SiFlask, SiHuggingface } from 'react-icons/si';
+import ScrambledTitle from './ui/ScrambledTitle';
 
 const skills = [
   { name: 'Python', icon: SiPython },
@@ -29,9 +30,11 @@ const Skills = () => {
         style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}
       >
         <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
-          <h2 style={{ fontSize: '3.5rem', marginBottom: '1rem', background: 'none', WebkitTextFillColor: 'initial', color: 'var(--text-main)', textTransform: 'none' }}>
-            Skills & <span style={{ color: 'var(--accent-neon)' }}>Technologies</span>
-          </h2>
+          <ScrambledTitle 
+            as="h2" 
+            text="Skills & Technologies" 
+            style={{ fontSize: '3.5rem', marginBottom: '1rem', background: 'none', WebkitTextFillColor: 'initial', color: 'var(--text-main)', textTransform: 'none' }}
+          />
           <p style={{ color: 'var(--text-muted)', fontSize: '1.1rem' }}>
             Proficient in modern AI/ML frameworkss
           </p>

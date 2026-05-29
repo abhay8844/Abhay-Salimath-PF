@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { BookOpen } from 'lucide-react';
+import ScrambledTitle from './ui/ScrambledTitle';
 
 const Research = () => {
   return (
@@ -10,14 +11,15 @@ const Research = () => {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.2 }}
         transition={{ duration: 0.6 }}
+        style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}
       >
-        <h2>Research</h2>
+        <ScrambledTitle as="h2" text="Research" style={{ textAlign: 'center' }} />
         
-        <div className="glass" style={{ padding: '3rem', marginTop: '2rem', display: 'flex', gap: '2rem', alignItems: 'flex-start' }}>
-          <div style={{ padding: '1rem', background: 'rgba(181, 56, 255, 0.1)', borderRadius: '50%', color: 'var(--accent-purple)' }}>
+        <div className="glass" style={{ padding: '3rem', marginTop: '2rem', display: 'flex', flexDirection: 'column', gap: '1.5rem', alignItems: 'center', textAlign: 'center', maxWidth: '800px', width: '100%' }}>
+          <div style={{ padding: '1rem', background: 'rgba(181, 56, 255, 0.1)', borderRadius: '50%', color: 'var(--accent-purple)', alignSelf: 'center' }}>
             <BookOpen size={40} />
           </div>
-          <div>
+          <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
             <h3 style={{ fontSize: '1.8rem', color: 'var(--text-main)', marginBottom: '1rem' }}>Object Detection App for Visually Impaired</h3>
             <h4 style={{ fontSize: '1.1rem', color: 'var(--accent-neon)', marginBottom: '1.5rem' }}>Published in IRJMETS • First Author • 11/2025</h4>
             <p style={{ color: 'var(--text-muted)', fontSize: '1.1rem', lineHeight: '1.8' }}>

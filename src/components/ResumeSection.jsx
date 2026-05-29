@@ -14,13 +14,13 @@ const ResumeSection = () => {
         transition={{ duration: 0.6 }}
       >
         <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '2rem' }}>
-          <div style={{ padding: '1.5rem', background: 'rgba(255, 0, 127, 0.1)', borderRadius: '50%', color: 'var(--accent-pink)' }}>
+          <div style={{ padding: '1.5rem', background: 'rgba(29, 161, 242, 0.1)', borderRadius: '50%', color: 'var(--primary)' }}>
             <FileText size={48} />
           </div>
         </div>
         
         <h2 style={{ fontSize: '2.5rem', marginBottom: '1rem', background: 'linear-gradient(90deg, var(--text-main), var(--text-muted))', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
-          My Full Resume
+          My Resume
         </h2>
         
         <p style={{ color: 'var(--text-muted)', fontSize: '1.1rem', marginBottom: '3rem' }}>

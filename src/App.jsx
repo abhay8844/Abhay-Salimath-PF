@@ -7,14 +7,12 @@ import Research from './components/Research';
 import Skills from './components/Skills';
 import ResumeSection from './components/ResumeSection';
 import Contact from './components/Contact';
+import BeamsBackground from './components/ui/BeamsBackground';
 
 function App() {
   return (
     <>
-      <div className="bg-grid"></div>
-      <div className="glow-orb" style={{ top: '10%', left: '-10%' }}></div>
-      <div className="glow-orb" style={{ top: '40%', right: '-10%' }}></div>
-      <div className="glow-orb" style={{ bottom: '10%', left: '20%' }}></div>
+      <BeamsBackground />
 
       <Navbar />
       
@@ -28,7 +26,7 @@ function App() {
         <Contact />
       </main>
 
-      <footer style={{ textAlign: 'center', padding: '2rem', borderTop: '1px solid var(--glass-border)', color: 'var(--text-muted)' }}>
+      <footer style={{ textAlign: 'center', padding: '2rem', borderTop: '1px solid var(--glass-border)', color: 'var(--text-muted)', paddingBottom: '6rem' }}>
         <p>© {new Date().getFullYear()} Abhay Salimath.</p>
       </footer>
     </>

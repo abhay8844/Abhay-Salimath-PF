@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ExternalLink, Code } from 'lucide-react';
+import ScrambledTitle from './ui/ScrambledTitle';
 
 const projects = [
   {
@@ -29,10 +30,11 @@ const Projects = () => {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.2 }}
         transition={{ duration: 0.6 }}
+        style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}
       >
-        <h2>Featured Projects</h2>
+        <ScrambledTitle as="h2" text="Featured AI/ML Projects" style={{ textAlign: 'center' }} />
         
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '2rem', marginTop: '2rem' }}>
+        <div style={{ width: '100%', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '2rem', marginTop: '2rem' }}>
           {projects.map((project, index) => (
             <motion.div 
               key={project.id} 
@@ -42,9 +44,9 @@ const Projects = () => {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.2, duration: 0.5 }}
-              whileHover={{ y: -10, boxShadow: '0 10px 30px rgba(181, 56, 255, 0.2)' }}
+              whileHover={{ y: -10, boxShadow: '0 10px 30px rgba(29, 161, 242, 0.2)' }}
             >
-              <h3 style={{ fontSize: '1.5rem', color: 'var(--accent-pink)' }}>{project.title}</h3>
+              <h3 style={{ fontSize: '1.5rem', color: 'var(--primary)' }}>{project.title}</h3>
               <p style={{ color: 'var(--text-muted)' }}>{project.description}</p>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginTop: 'auto', paddingTop: '1rem' }}>
                 {project.tech.map(t => (
