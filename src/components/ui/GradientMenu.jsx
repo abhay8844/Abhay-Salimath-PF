@@ -4,7 +4,7 @@ import { FiMail, FiGithub, FiLinkedin } from 'react-icons/fi';
 const menuItems = [
   { title: 'Email', icon: <FiMail size={24} />, gradientFrom: '#1e9df1', gradientTo: '#1da1f2', href: 'mailto:abhayvsalimath880055@gmail.com' },
   { title: 'GitHub', icon: <FiGithub size={24} />, gradientFrom: '#56CCF2', gradientTo: '#2F80ED', href: 'https://github.com/abhay8844' },
-  { title: 'LinkedIn', icon: <FiLinkedin size={24} />, gradientFrom: '#a955ff', gradientTo: '#ea51ff', href: '#' }
+  { title: 'LinkedIn', icon: <FiLinkedin size={24} />, gradientFrom: '#a955ff', gradientTo: '#ea51ff', href: 'https://www.linkedin.com/in/abhay-salimath-393b66378/' }
 ];
 
 export default function GradientMenu() {
