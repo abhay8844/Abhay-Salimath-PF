@@ -5,25 +5,6 @@ import { motion } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
 import ScrambledTitle from './ui/ScrambledTitle';
 
-const FloatingObject = () => {
-  const meshRef = useRef();
-
-  useFrame((state, delta) => {
-    if (!meshRef.current) return;
-    meshRef.current.rotation.x += delta * 0.2;
-    meshRef.current.rotation.y += delta * 0.3;
-  });
-
-  return (
-    <Float speed={2} rotationIntensity={1} floatIntensity={2}>
-      <mesh ref={meshRef}>
-        <octahedronGeometry args={[1.5, 0]} />
-        <meshStandardMaterial color="#1e9df1" wireframe opacity={0.5} transparent emissive="#1e9df1" emissiveIntensity={0.5} />
-      </mesh>
-    </Float>
-  );
-};
-
 const Home = () => {
   return (
     <section id="home" className="section" style={{ position: 'relative', height: '100vh', overflow: 'hidden' }}>
@@ -33,7 +14,6 @@ const Home = () => {
           <ambientLight intensity={0.5} />
           <pointLight position={[10, 10, 10]} intensity={1} color="#00f0ff" />
           <Stars radius={100} depth={50} count={5000} factor={4} saturation={0} fade speed={1} />
-          <FloatingObject />
         </Canvas>
       </div>
 
