@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ExternalLink, Code } from 'lucide-react';
+import { Code } from 'lucide-react';
 import ScrambledTitle from './ui/ScrambledTitle';
 
 const projects = [
@@ -18,6 +18,14 @@ const projects = [
     description: 'Enabled real-time surroundings recognition for visually impaired users by building an Android app with an on-device object-detection model. Achieved functional inference on mid-range devices.',
     tech: ['Kotlin', 'Android Studio', 'TensorFlow Lite', 'Ultralytics'],
     github: 'https://github.com/abhay8844/VisionAssist',
+    demo: '#'
+  },
+  {
+    id: 3,
+    title: 'Markitdown',
+    description: 'A robust markdown converter tool designed to convert various document formats (such as PDF, DOCX, XLSX, and HTML) into clean, structured Markdown. Built to streamline document processing workloads.',
+    tech: ['Python', 'Markdown', 'Document Parsing', 'CLI'],
+    github: 'https://github.com/abhay8844/markitdown-converter',
     demo: '#'
   }
 ];
